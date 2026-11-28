@@ -23,7 +23,7 @@
 
 ## Local AppSec body policy
 
-This fork includes upstream **v0.15.0** (commit `4a6ce1d`) as of 9 November
+This fork includes upstream **v0.15.1** (commit `1b9a1b4`) as of 29 November
 2026. Its default branch, `fix/appsec-unknown-length-fail-closed`, retains the
 additional policy below; the upstream release tags do not contain that patch.
 Build this branch (or a tested commit on it) using xcaddy's `--replace` option.
